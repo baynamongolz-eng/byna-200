@@ -1,0 +1,165 @@
+/* Үндсэн тохиргоо */
+body { 
+    margin: 0; 
+    overflow: hidden; 
+    font-family: 'Segoe UI', Roboto, sans-serif; 
+    background: #030712; 
+    user-select: none; 
+    touch-action: none; 
+}
+
+/* ДЭЭД ЗҮҮН ТАЛ: Тоглоомын явцын HUD */
+#ui-layer { 
+    position: absolute; 
+    top: 15px; 
+    left: 15px; 
+    z-index: 100; 
+    pointer-events: none; 
+}
+.stat-box { 
+    background: rgba(3, 7, 18, 0.85);
+    padding: 8px 16px; 
+    border-radius: 10px; 
+    border: 1px solid #ff3366; 
+    margin-bottom: 6px; 
+    color: #fff; 
+    width: 140px; 
+    box-shadow: 0 0 15px rgba(255, 51, 102, 0.2);
+    backdrop-filter: blur(6px);
+}
+.hud-label { 
+    font-size: 10px; 
+    color: #9ca3af; 
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* ДЭЭД БАРУУН ТАЛ: Машин сонгох болон Эхлэх цэс */
+#start-screen { 
+    position: absolute; 
+    top: 15px; 
+    right: 15px; 
+    z-index: 100; 
+    background: rgba(17, 24, 39, 0.85);
+    padding: 15px;
+    border-radius: 15px;
+    border: 1px solid #4b5563;
+    width: 280px;
+    backdrop-filter: blur(6px);
+}
+.menu-title {
+    font-size: 24px; 
+    color: #fff; 
+    margin: 0 0 5px 0; 
+    letter-spacing: 2px; 
+    text-shadow: 0 0 10px #ff3366;
+    text-align: center;
+}
+.car-selector {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+}
+.car-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid #4b5563;
+    border-radius: 10px;
+    padding: 10px;
+    flex: 1;
+    text-align: center;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.car-card.selected {
+    border-color: #ff3366;
+    background: rgba(255, 51, 102, 0.2);
+    box-shadow: 0 0 15px rgba(255, 51, 102, 0.3);
+}
+.car-card h3 { margin: 0 0 3px 0; font-size: 13px; }
+.car-card p { margin: 0; font-size: 10px; color: #9ca3af; }
+#start-btn { 
+    width: 100%;
+    padding: 10px 0; 
+    background: linear-gradient(90deg, #ff3366, #ff6633); 
+    color: #fff; 
+    border: none; 
+    font-weight: bold; 
+    font-size: 14px; 
+    cursor: pointer; 
+    border-radius: 8px; 
+    box-shadow: 0 0 15px rgba(255, 51, 102, 0.4); 
+    letter-spacing: 1px;
+}
+
+/* ДЭЭД ТӨВ: Спидометр */
+#speedo { 
+    position: absolute; 
+    top: 15px; 
+    left: 50%; 
+    transform: translateX(-50%); 
+    color: #ffffff; 
+    font-size: 35px; 
+    z-index: 100; 
+    font-weight: 900; 
+    text-shadow: 0 0 15px #ff3366; 
+    text-align: center; 
+}
+
+/* ДҮҮРЭН ДЭЛГЕЦ: Төвд байрлах Game Over хэсэг */
+#gameover { 
+    position: absolute; 
+    top: 45%; 
+    left: 50%; 
+    transform: translate(-50%, -50%);
+    display: none; 
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center; 
+    z-index: 150; 
+    color: #ff3366; 
+    background: rgba(3, 7, 18, 0.9);
+    padding: 30px;
+    border-radius: 20px;
+    border: 2px solid #ff3366;
+    box-shadow: 0 0 40px rgba(255, 51, 102, 0.5);
+    backdrop-filter: blur(8px);
+}
+
+/* ДООД ТАЛ: Гар утасны удирдлага */
+#controls-container { 
+    position: absolute;
+    bottom: 0; left: 0; width: 100%; height: 100%;
+    z-index: 100;
+    pointer-events: none; 
+}
+#steering, #pedals { 
+    position: absolute; 
+    bottom: 30px; 
+    display: flex; 
+    gap: 15px; 
+    pointer-events: auto;
+}
+#steering { left: 20px; }
+#pedals { right: 20px; align-items: flex-end; }
+
+.btn { 
+    background: rgba(3, 7, 18, 0.6); 
+    border: 2px solid #ff3366; 
+    border-radius: 50%; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    color: #fff; 
+    width: 80px; height: 80px; 
+    font-size: 28px; 
+    box-shadow: 0 0 15px rgba(255, 51, 102, 0.2); 
+    cursor: pointer;
+}
+.btn:active { background: rgba(255, 51, 102, 0.4); transform: scale(0.9); }
+#btn-fire {
+    width: 90px; height: 90px;
+    background: linear-gradient(135deg, #ff3300, #ffaa00);
+    border: none; font-weight: bold; font-size: 15px;
+    box-shadow: 0 0 25px rgba(255, 51, 0, 0.5);
+}
